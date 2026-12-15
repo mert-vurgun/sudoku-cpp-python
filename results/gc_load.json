@@ -1,0 +1,58 @@
+[
+  {
+    "n": 1000,
+    "gc": "on",
+    "load_ms_mean": 36.5,
+    "us_per_board": 36.5,
+    "collections": 46
+  },
+  {
+    "n": 1000,
+    "gc": "off",
+    "load_ms_mean": 28.0,
+    "us_per_board": 28.0,
+    "collections": 3
+  },
+  {
+    "n": 2500,
+    "gc": "on",
+    "load_ms_mean": 85.8,
+    "us_per_board": 34.3,
+    "collections": 110
+  },
+  {
+    "n": 2500,
+    "gc": "off",
+    "load_ms_mean": 63.5,
+    "us_per_board": 25.4,
+    "collections": 3
+  },
+  {
+    "n": 5000,
+    "gc": "on",
+    "load_ms_mean": 213.2,
+    "us_per_board": 42.6,
+    "collections": 218
+  },
+  {
+    "n": 5000,
+    "gc": "off",
+    "load_ms_mean": 122.7,
+    "us_per_board": 24.5,
+    "collections": 3
+  },
+  {
+    "n": 10000,
+    "gc": "on",
+    "load_ms_mean": 511.4,
+    "us_per_board": 51.1,
+    "collections": 433
+  },
+  {
+    "n": 10000,
+    "gc": "off",
+    "load_ms_mean": 304.5,
+    "us_per_board": 30.5,
+    "collections": 3
+  }
+]
